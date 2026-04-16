@@ -1,2 +1,18 @@
-# Online-book-store
-An online book store project developed using HTML, CSS, and basic programming concepts, enabling users to browse, search, and manage book purchases efficiently
+# 📚 Online Book Store
+
+## Description
+An online book store web application where users can browse, search, and purchase books easily.
+
+## Features
+- Browse books  
+- Search books  
+- Add to cart  
+- Simple purchase system  
+
+## Technologies Used
+- HTML  
+- CSS  
+- JavaScript  
+
+## Author
+Abhay Pratap Singh
